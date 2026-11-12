@@ -7,7 +7,7 @@ function calculate3xPlus1($n) {
         throw new InvalidArgumentException('Input must be a positive number.');
     }
 
-    $iterations = 1;;
+    $iterations = 1;
     $maxValue = $n;
     
     while ($n != 1) {
